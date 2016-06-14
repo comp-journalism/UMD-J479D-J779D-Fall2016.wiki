@@ -14,7 +14,7 @@ Be sure to cover the following points:
 **Papers**
 
 
-**Open Dates (sign up here by clicking "edit" in the upper right corner, list your name and the paper you will present)**  
+**Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
 - November 7
 - November 14
