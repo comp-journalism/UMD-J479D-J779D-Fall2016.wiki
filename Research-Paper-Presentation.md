@@ -12,7 +12,8 @@ Be sure to cover the following points:
 - What aspects of the paper are worth debating? What questions can you pose to the class to develop a conversation about the paper? 
 
 **Papers**
-
+- Johanna Fulda, Matthew Brehmer, and Tamara Munzner. TimeLineCurator: Interactive Authoring of Visual Timelines from Unstructured Text. IEEE Transactions on Visualization and Computer Graphics (TVCG). Proceedings of IEEE Conference on Visual Analytics Science and Technology (VAST), 2015. [PDF](http://www.cs.ubc.ca/labs/imager/tr/2015/TimeLineCurator/tlc_2015.pdf)
+- Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report. [PDF](http://research.microsoft.com/pubs/264484/MSR-TR-2016-14-Storytelling-Techniques.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
