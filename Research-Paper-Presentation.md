@@ -14,7 +14,7 @@ Be sure to cover the following points:
 **Papers**
 - Johanna Fulda, Matthew Brehmer, and Tamara Munzner. TimeLineCurator: Interactive Authoring of Visual Timelines from Unstructured Text. IEEE Transactions on Visualization and Computer Graphics (TVCG). Proceedings of IEEE Conference on Visual Analytics Science and Technology (VAST), 2015. [PDF](http://www.cs.ubc.ca/labs/imager/tr/2015/TimeLineCurator/tlc_2015.pdf)
 - Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report. [PDF](http://research.microsoft.com/pubs/264484/MSR-TR-2016-14-Storytelling-Techniques.pdf)
-- Yea-Seul Kim, Jessica Hullman, Maneesh Agrawala. Generating Personalized Spatial Analogies for Distances and Areas. Proc. Conference on Human Factors in Computing Systems (CHI) [PDF](http://faculty.washington.edu/jhullman/spatialAnalogies.pdf)
+- Yea-Seul Kim, Jessica Hullman, Maneesh Agrawala. Generating Personalized Spatial Analogies for Distances and Areas. Proc. Conference on Human Factors in Computing Systems (CHI). 2016. [PDF](http://faculty.washington.edu/jhullman/spatialAnalogies.pdf)
 - Fanny Chevalier, Nathalie Henry Riche, Catherine Plaisant, Amira Chalbi, Christophe Hurter. Animations 25 Years Later: New Roles and Opportunities. Proc. Advanced Visual Interfaces (AVI). 2016. [PDF](http://hcil2.cs.umd.edu/trs/2016-07/2016-07.pdf)
 - Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. [PDF](http://hci.cs.umanitoba.ca/assets/publication_files/DataVideoStorytellingCHI2015_Revision_Final.pdf)
 - Jeremy Boy, Ronald A. Rensink, Enrico Bertini, Jean-Daniel Fekete. A Principled
@@ -22,6 +22,7 @@ Way of Assessing Visualization Literacy. IEEE Transactions on Visualization and 
 Graphics, Institute of Electrical and Electronics Engineers, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - S. Gratzl, A. Lex, N. Gehlenborg, N. Cosgrove, and M. Streit. From Visual Exploration to Storytelling and Back Again. Proc. EuroVis 2016. [PDF](https://www.jku.at/cg/content/e263915/e301730/2016_eurovis_clue.pdf)
 -  Drew Skau, Robert Kosara. Arcs, Angles, or Areas: Individual Data Encodings in Pie and Donut Charts. Proc. EuroVis 2016. [PDF](http://kosara.net/papers/2016/Skau-EuroVis-2016.pdf)
+- Benjamin Bach, Natalie Kerracher, Kyle Wm. Hall, Sheelagh Carpendale, Jessie Kennedy, and Nathalie Henry Riche. 2016. Telling Stories about Dynamic Networks with Graph Comics. Proc. Human Factors in Computing Systems (CHI). 2016. [PDF](https://hal.inria.fr/hal-01256099/document)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
