@@ -20,6 +20,7 @@ Be sure to cover the following points:
 - Jeremy Boy, Ronald A. Rensink, Enrico Bertini, Jean-Daniel Fekete. A Principled
 Way of Assessing Visualization Literacy. IEEE Transactions on Visualization and Computer
 Graphics, Institute of Electrical and Electronics Engineers, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
+- S. Gratzl, A. Lex, N. Gehlenborg, N. Cosgrove, and M. Streit. From Visual Exploration to Storytelling and Back Again. Proc. EuroVis 2016. [PDF](https://www.jku.at/cg/content/e263915/e301730/2016_eurovis_clue.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
