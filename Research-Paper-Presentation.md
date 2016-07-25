@@ -17,6 +17,9 @@ Be sure to cover the following points:
 - Yea-Seul Kim, Jessica Hullman, Maneesh Agrawala. Generating Personalized Spatial Analogies for Distances and Areas. Proc. Conference on Human Factors in Computing Systems (CHI) [PDF](http://faculty.washington.edu/jhullman/spatialAnalogies.pdf)
 - Fanny Chevalier, Nathalie Henry Riche, Catherine Plaisant, Amira Chalbi, Christophe Hurter. Animations 25 Years Later: New Roles and Opportunities. Proc. Advanced Visual Interfaces (AVI). 2016. [PDF](http://hcil2.cs.umd.edu/trs/2016-07/2016-07.pdf)
 - Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. [PDF](http://hci.cs.umanitoba.ca/assets/publication_files/DataVideoStorytellingCHI2015_Revision_Final.pdf)
+- Jeremy Boy, Ronald A. Rensink, Enrico Bertini, Jean-Daniel Fekete. A Principled
+Way of Assessing Visualization Literacy. IEEE Transactions on Visualization and Computer
+Graphics, Institute of Electrical and Electronics Engineers, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
