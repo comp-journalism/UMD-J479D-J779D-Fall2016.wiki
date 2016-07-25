@@ -16,6 +16,7 @@ Be sure to cover the following points:
 - Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report. [PDF](http://research.microsoft.com/pubs/264484/MSR-TR-2016-14-Storytelling-Techniques.pdf)
 - Yea-Seul Kim, Jessica Hullman, Maneesh Agrawala. Generating Personalized Spatial Analogies for Distances and Areas. Proc. Conference on Human Factors in Computing Systems (CHI) [PDF](http://faculty.washington.edu/jhullman/spatialAnalogies.pdf)
 - Fanny Chevalier, Nathalie Henry Riche, Catherine Plaisant, Amira Chalbi, Christophe Hurter. Animations 25 Years Later: New Roles and Opportunities. Proc. Advanced Visual Interfaces (AVI). 2016. [PDF](http://hcil2.cs.umd.edu/trs/2016-07/2016-07.pdf)
+- Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. [PDF](http://hci.cs.umanitoba.ca/assets/publication_files/DataVideoStorytellingCHI2015_Revision_Final.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
