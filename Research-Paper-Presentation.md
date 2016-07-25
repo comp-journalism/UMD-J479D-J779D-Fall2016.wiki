@@ -21,6 +21,7 @@ Be sure to cover the following points:
 Way of Assessing Visualization Literacy. IEEE Transactions on Visualization and Computer
 Graphics, Institute of Electrical and Electronics Engineers, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - S. Gratzl, A. Lex, N. Gehlenborg, N. Cosgrove, and M. Streit. From Visual Exploration to Storytelling and Back Again. Proc. EuroVis 2016. [PDF](https://www.jku.at/cg/content/e263915/e301730/2016_eurovis_clue.pdf)
+-  Drew Skau, Robert Kosara, Arcs, Angles, or Areas: Individual Data Encodings in Pie and Donut Charts. Proc. EuroVis 2016. [PDF](http://kosara.net/papers/2016/Skau-EuroVis-2016.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
