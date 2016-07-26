@@ -11,6 +11,8 @@ Be sure to cover the following points:
 - What did the paper contribute, what new insights or ideas did it introduce that caught your eye or surprised you? 
 - What aspects of the paper are worth debating? What questions can you pose to the class to develop a conversation about the paper? 
 
+Presentations will be evaluated on (1) quality of the summary including your own insights, critique, or synthesis of the material, (2) clarity of the delivery of the presentation in an engaging way (i.e. not just reading power points slides), (3) making at attempt to interact with and develop a meaningful discussion with the audience. 
+
 **Papers**
 - Johanna Fulda, Matthew Brehmer, and Tamara Munzner. TimeLineCurator: Interactive Authoring of Visual Timelines from Unstructured Text. IEEE Transactions on Visualization and Computer Graphics (TVCG). Proceedings of IEEE Conference on Visual Analytics Science and Technology (VAST), 2015. [PDF](http://www.cs.ubc.ca/labs/imager/tr/2015/TimeLineCurator/tlc_2015.pdf)
 - Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report. [PDF](http://research.microsoft.com/pubs/264484/MSR-TR-2016-14-Storytelling-Techniques.pdf)
