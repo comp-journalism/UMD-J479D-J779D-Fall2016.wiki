@@ -1,7 +1,7 @@
 **Assignment #2 - Illustrating a Data-Driven News Investigation**
 
 **Out:** September 26, 2016  
-**Due:** October 17, 2015  
+**Due:** October 10, 2015  
 
 **Overview**  
 The goals of this assignment are to get you thinking about illustrating the news using visualization, and to gain experience using Vega-lite to create those visualizations. You’ll start by examining a specific investigative, data-driven story from ProPublica while considering and sketching out different visualizations that might support claims made in the article. Then you’ll work to implement at least two of your visualization ideas in [Vega-lite](https://vega.github.io/vega-lite/), and produce an article page that integrates those visualizations into the flow of the text to help tell the story. 
