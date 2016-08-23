@@ -28,6 +28,7 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - F. Amini, N. H. Riche, B. Lee, A. M. Hernández, and P. Irani. Authoring Data-Driven Videos with DataClips. To appear in IEEE Transactions on Visualization and Computer Graphics, InfoVis 2016. [Project page](http://hci.cs.umanitoba.ca/publications/details/dataclips)
 - Nam Wook Kim, Eston Schweickart, Zhicheng Liu, Mira Dontcheva, Wilmot Li, Jovan Popovic, Hanspeter Pfister. Data-Driven Guides: Supporting Expressive Design for Information Graphics. InfoVis 2016. [PDF](http://www.zcliu.org/ddg/DDG-InfoVis16.pdf)
 - Steve Haroz, Robert Kosara, Steven L. Franconeri. The Connected Scatterplot for Presenting Paired Time Series. TVCG 2016. [PDF](https://research.tableau.com/sites/default/files/Haroz-TVCG-2016.pdf)
+- Yvonne Jansen, Pierre Dragicevic, Petra Isenberg, Jason Alexander, Abhijit Karnik, et al. Opportunities and Challenges for Data Physicalization. Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI), Apr 2015. [PDF](https://hal.inria.fr/hal-01120152/document)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
