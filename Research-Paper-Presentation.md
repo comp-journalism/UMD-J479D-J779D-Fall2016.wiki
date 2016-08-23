@@ -21,10 +21,13 @@ Presentations will be evaluated on (1) quality of the summary including your own
 - Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. [PDF](http://hci.cs.umanitoba.ca/assets/publication_files/DataVideoStorytellingCHI2015_Revision_Final.pdf)
 - Jeremy Boy, Ronald A. Rensink, Enrico Bertini, Jean-Daniel Fekete. A Principled
 Way of Assessing Visualization Literacy. IEEE Transactions on Visualization and Computer
-Graphics, Institute of Electrical and Electronics Engineers, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
+Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - S. Gratzl, A. Lex, N. Gehlenborg, N. Cosgrove, and M. Streit. From Visual Exploration to Storytelling and Back Again. Proc. EuroVis 2016. [PDF](https://www.jku.at/cg/content/e263915/e301730/2016_eurovis_clue.pdf)
 -  Drew Skau, Robert Kosara. Arcs, Angles, or Areas: Individual Data Encodings in Pie and Donut Charts. Proc. EuroVis 2016. [PDF](http://kosara.net/papers/2016/Skau-EuroVis-2016.pdf)
 - Benjamin Bach, Natalie Kerracher, Kyle Wm. Hall, Sheelagh Carpendale, Jessie Kennedy, and Nathalie Henry Riche. 2016. Telling Stories about Dynamic Networks with Graph Comics. Proc. Human Factors in Computing Systems (CHI). 2016. [PDF](https://hal.inria.fr/hal-01256099/document)
+- F. Amini, N. H. Riche, B. Lee, A. M. Hernández, and P. Irani. Authoring Data-Driven Videos with DataClips. To appear in IEEE Transactions on Visualization and Computer Graphics, InfoVis 2016. [Project page](http://hci.cs.umanitoba.ca/publications/details/dataclips)
+- Nam Wook Kim, Eston Schweickart, Zhicheng Liu, Mira Dontcheva, Wilmot Li, Jovan Popovic, Hanspeter Pfister. Data-Driven Guides: Supporting Expressive Design for Information Graphics. InfoVis 2016. [PDF](http://www.zcliu.org/ddg/DDG-InfoVis16.pdf)
+- Steve Haroz, Robert Kosara, Steven L. Franconeri. The Connected Scatterplot for Presenting Paired Time Series. TVCG 2016. [PDF](https://research.tableau.com/sites/default/files/Haroz-TVCG-2016.pdf)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31
