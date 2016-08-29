@@ -31,7 +31,8 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - Yvonne Jansen, Pierre Dragicevic, Petra Isenberg, Jason Alexander, Abhijit Karnik, et al. Opportunities and Challenges for Data Physicalization. Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI), Apr 2015. [PDF](https://hal.inria.fr/hal-01120152/document)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
-- October 31
+- October 31 
+  - Nick Diakopoulos. "Opportunities and Challenges for Data Physicalization"
 - November 7
 - November 14
 - November 21
