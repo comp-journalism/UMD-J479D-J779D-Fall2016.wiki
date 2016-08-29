@@ -32,7 +32,6 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31 
-  - Nick Diakopoulos. "Opportunities and Challenges for Data Physicalization"
 - November 7
 - November 14
 - November 21
