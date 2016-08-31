@@ -33,9 +33,9 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 31 
 - November 7  
-**Snigdha Petluru**: Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report.
+  - **Snigdha Petluru**: Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report.
 - November 14
-**Isha Kaur Ratti**: Data-Driven Guides: Supporting Expressive Design for Information Graphics
+  - **Isha Kaur Ratti**: Data-Driven Guides: Supporting Expressive Design for Information Graphics
 - November 21
 - November 28 (slot 1)
 - November 28 (slot 2)
