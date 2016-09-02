@@ -1,7 +1,7 @@
 ##For 779D students only!##
 
 **Instructions.**
-Please sign up to read, present, and lead a discussion on one of the following research papers in class. You should make your selection before the 2nd class meeting. Further below you'll find a list of available dates where you should list your name and the paper you're going to cover on that date. 
+Please sign up to read, present, and lead a discussion on one of the following research papers in class. You should make your selection before the 2nd class meeting (each paper can only be selected by one person). Further below you'll find a list of available dates where you should list your name and the paper you're going to cover on that date. 
 
 You'll have about 20 minutes. Because the rest of the class won't have read the paper you'll be responsible for summarizing and presenting the main findings of that paper as well as developing a conversation with the class based on findings and interesting questions that emerge. 
 
