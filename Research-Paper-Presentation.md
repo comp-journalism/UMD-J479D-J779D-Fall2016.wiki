@@ -31,7 +31,9 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - Yvonne Jansen, Pierre Dragicevic, Petra Isenberg, Jason Alexander, Abhijit Karnik, et al. Opportunities and Challenges for Data Physicalization. Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI), Apr 2015. [PDF](https://hal.inria.fr/hal-01120152/document)
 
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
-- October 31 
+- October 24
+- October 31 (slot 1)
+- October 31 (slot 2)
 - November 7  
   - **Snigdha Petluru**: Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report.
 - November 14
@@ -40,4 +42,6 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - November 28 (slot 1)
 - November 28 (slot 2)
 - November 28 (slot 3)
-- December 5
+- November 28 (slot 4)
+- December 5 (slot 1)
+- December 5 (slot 2)
