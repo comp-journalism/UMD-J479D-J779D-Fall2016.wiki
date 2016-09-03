@@ -39,6 +39,7 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - November 14
   - **Isha Kaur Ratti**: Data-Driven Guides: Supporting Expressive Design for Information Graphics
 - November 21
+  - **Akshata S Salehittal**: Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. 
 - November 28 (slot 1)
 - November 28 (slot 2)
 - November 28 (slot 3)
