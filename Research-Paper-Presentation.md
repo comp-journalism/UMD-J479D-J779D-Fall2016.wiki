@@ -41,6 +41,7 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - November 21
   - **Akshata S Salehittal**: Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. 
 - November 28 (slot 1)
+  - **Nick Thieme**: Yea-Seul Kim, Jessica Hullman, Maneesh Agrawala. Generating Personalized Spatial Analogies for Distances and Areas. Proc. Conference on Human Factors in Computing Systems (CHI). 2016.
 - November 28 (slot 2)
   - **Sanjna Srivatsa**: S. Gratzl, A. Lex, N. Gehlenborg, N. Cosgrove, and M. Streit. From Visual Exploration to Storytelling and Back Again. Proc. EuroVis 2016
 - November 28 (slot 3)
