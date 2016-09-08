@@ -46,6 +46,7 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - November 28 (slot 2)
   - **Sanjna Srivatsa**: S. Gratzl, A. Lex, N. Gehlenborg, N. Cosgrove, and M. Streit. From Visual Exploration to Storytelling and Back Again. Proc. EuroVis 2016
 - November 28 (slot 3)
+  - **Utkarsha Devkar**: Yvonne Jansen, Pierre Dragicevic, Petra Isenberg, Jason Alexander, Abhijit Karnik, et al. Opportunities and Challenges for Data Physicalization. Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI), Apr 2015.
 - November 28 (slot 4)
 - December 5 (slot 1)
 - December 5 (slot 2)
