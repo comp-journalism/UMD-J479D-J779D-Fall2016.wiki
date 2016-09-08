@@ -34,7 +34,7 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - October 24
 - October 31 (slot 1)
 - October 31 (slot 2)
-  - **Karishma Ghiya** : Fanny Chevalier, Nathalie Henry Riche, Catherine Plaisant, Amira Chalbi, Christophe Hurter. Animations 25 Years Later: New Roles and Opportunities. Proc. Advanced Visual Interfaces (AVI). 2016. [PDF](http://hcil2.cs.umd.edu/trs/2016-07/2016-07.pdf)
+  - **Karishma Ghiya** : Fanny Chevalier, Nathalie Henry Riche, Catherine Plaisant, Amira Chalbi, Christophe Hurter. Animations 25 Years Later: New Roles and Opportunities. Proc. Advanced Visual Interfaces (AVI). 2016.
 - November 7  
   - **Snigdha Petluru**: Charles D. Stolper, Bongshin Lee, Nathalie Henry Riche, and John Stasko. Emerging and Recurring Data-Driven Storytelling Techniques: Analysis of a Curated Collection of Recent Stories. Microsoft Technical Report.
 - November 14
