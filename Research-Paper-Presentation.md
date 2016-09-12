@@ -33,6 +33,8 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 **Open Dates (sign up here by clicking "edit" in the upper right corner, pick a slot and list your name and the paper you will present)**  
 - October 24
 - October 31 (slot 1)
+F. Amini, N. H. Riche, B. Lee, A. M. Hernández, and P. Irani. Authoring Data-Driven Videos with DataClips. To appear in IEEE Transactions on Visualization and Computer Graphics, InfoVis 2016. Project page
+
 - October 31 (slot 2)
   - **Karishma Ghiya** : Fanny Chevalier, Nathalie Henry Riche, Catherine Plaisant, Amira Chalbi, Christophe Hurter. Animations 25 Years Later: New Roles and Opportunities. Proc. Advanced Visual Interfaces (AVI). 2016.
 - November 7  
