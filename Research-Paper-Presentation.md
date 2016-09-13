@@ -52,4 +52,5 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - November 28 (slot 4)
   - **Kushal Thakkar**: Johanna Fulda, Matthew Brehmer, and Tamara Munzner. TimeLineCurator: Interactive Authoring of Visual Timelines from Unstructured Text. IEEE Transactions on Visualization and Computer Graphics (TVCG). Proceedings of IEEE Conference on Visual Analytics Science and Technology (VAST), 2015. [PDF](http://www.cs.ubc.ca/labs/imager/tr/2015/TimeLineCurator/tlc_2015.pdf)
 - December 5 (slot 1)
+  - **Gaurav Shahane**: Benjamin Bach, Natalie Kerracher, Kyle Wm. Hall, Sheelagh Carpendale, Jessie Kennedy, and Nathalie Henry Riche. 2016. Telling Stories about Dynamic Networks with Graph Comics. Proc. Human Factors in Computing Systems (CHI). 2016.
 - December 5 (slot 2)
