@@ -56,3 +56,4 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - December 5 (slot 1)
   - **Gaurav Shahane**: Benjamin Bach, Natalie Kerracher, Kyle Wm. Hall, Sheelagh Carpendale, Jessie Kennedy, and Nathalie Henry Riche. 2016. Telling Stories about Dynamic Networks with Graph Comics. Proc. Human Factors in Computing Systems (CHI). 2016.
 - December 5 (slot 2)
+  - ** Deon Crasto**: Jeremy Boy, Ronald A. Rensink, Enrico Bertini, Jean-Daniel Fekete. A Principled Way of Assessing Visualization Literacy. IEEE Transactions on Visualization and Computer Graphics, 2014, 20 (12)
