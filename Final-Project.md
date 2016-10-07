@@ -4,7 +4,7 @@ Note: Deadlines are at 1pm on the day listed
 * Monday, 10/10/16 Project out
 * Friday, 10/28/16 Project Proposal DUE (email to nad@umd.edu)
 * Monday, 11/21/16 Project Progress Report Presentation DUE (in class presentation)
-* Monday, 12/12/15 Final Project Presentation DUE (in class presentation with guest evaluators)
+* Monday, 12/12/15 Final Project Presentation DUE (in class presentation)
 * Friday, 12/16/15 Final Project Report DUE (email to nad@umd.edu)
 
 # Project Description
