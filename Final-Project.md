@@ -3,9 +3,9 @@ Note: Deadlines are at 1pm on the day listed
 
 * Monday, 10/10/16 Project out
 * Friday, 10/28/16 Project Proposal DUE (email to nad@umd.edu)
-* 11/21/16 Project Progress Report Presentation DUE (in class presentation)
-* 12/12/15 Final Project Presentation DUE (in class presentation with guest evaluators)
-* 12/16/15 Final Project Report DUE (email to nad@umd.edu)
+* Monday, 11/21/16 Project Progress Report Presentation DUE (in class presentation)
+* Monday, 12/12/15 Final Project Presentation DUE (in class presentation with guest evaluators)
+* Friday, 12/16/15 Final Project Report DUE (email to nad@umd.edu)
 
 # Project Description
 Your final data visualization project should show that you have integrated the knowledge you acquire in this class and are able to apply it in the design and implementation of a data visualization story package. You’ll do this project with a partner which will be assigned (details below). 
