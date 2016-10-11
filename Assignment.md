@@ -39,172 +39,69 @@ ProPublica, Jan. 7, 2015, 2 p.m.</i></p>
 <p class="p5">Eliquis, the anticoagulant jointly marketed by Bristol-Myers Squibb and Pfizer, ranked second in its link to spending on physicians, with nearly $8 million, our analysis showed. In a statement, the companies said their spending helps ensure physicians understand the appropriate use of Eliquis. Because the drug is prescribed by physicians in different specialties, the statement said, "it is critical to have a speaker program that adequately provides robust education to these physicians."</p>
 <p class="p5">The drug associated with the third-most payments to doctors was <a href="http://projects.propublica.org/open-payments/?search=drug&amp;main=5690&amp;compare="><span class="s2">Brilinta</span></a>, a different type of blood thinner made by AstraZeneca that vies for sales with Plavix, which is now available generically. In an email, AstraZeneca said it had identified Brilinta as one of its "key platforms for growth" and increased speaker and research spending on it. "Physicians are also indispensable partners in our efforts to bring new medicines to patients," the company said.</p>
 <p class="p5"> 
-{
-  "width": 1,
-  "height": 1,
-  "padding": "auto",
-  "data": [
-    {
-      "name": "source",
-      "values": [
-        {
-          "Medicine Class": "Immunilogical Agent",
-          "Number of Medications": 48
-        },
-        {
-          "Medicine Class": "Antineoplastic Agent",
-          "Number of Medications": 92
-        },
-        {
-          "Medicine Class": "Antipsychotic",
-          "Number of Medications": 17
-        },
-        {
-          "Medicine Class": "Antiviral",
-          "Number of Medications": 25
-        },
-        {
-          "Medicine Class": "Diagnostic",
-          "Number of Medications": 25
-        },
-        {
-          "Medicine Class": "Central Nervous System",
-          "Number of Medications": 38
-        },
-        {
-          "Medicine Class": "Vaccine",
-          "Number of Medications": 36
-        },
-        {
-          "Medicine Class": "Antidiabetic",
-          "Number of Medications": 33
-        },
-        {
-          "Medicine Class": "Gastrointestinal Agent",
-          "Number of Medications": 30
-        },
-        {
-          "Medicine Class": "Anticonvulsent",
-          "Number of Medications": 20
-        }
-      ],
-      "format": {
-        "type": "json",
-        "parse": {"Number of Medications": "number"}
-      },
-      "transform": [
-        {
-          "type": "filter",
-          "test": "datum[\"Number of Medications\"] !== null && !isNaN(datum[\"Number of Medications\"])"
-        }
-      ]
-    },
-    {
-      "name": "layout",
-      "source": "source",
-      "transform": [
-        {
-          "type": "aggregate",
-          "summarize": [{"field": "Medicine Class","ops": ["distinct"]}]
-        },
-        {
-          "type": "formula",
-          "field": "width",
-          "expr": "(datum[\"distinct_Medicine Class\"] + 1) * 21"
-        },
-        {"type": "formula","field": "height","expr": "200"}
-      ]
+<head>
+  <title>Vega Lite Bar Chart</title>
+  <meta charset="utf-8">
+
+  <script src="//d3js.org/d3.v3.min.js"></script>
+  <script src="//vega.github.io/vega/vega.js"></script>
+  <script src="//vega.github.io/vega-lite/vega-lite.js"></script>
+  <script src="//vega.github.io/vega-editor/vendor/vega-embed.js" charset="utf-8"></script>
+
+  <style media="screen">
+    /* Add space between vega-embed links  */
+    .vega-actions a {
+      margin-right: 5px;
     }
-  ],
-  "marks": [
-    {
-      "name": "root",
-      "type": "group",
-      "description": "A simple bar chart with embedded data.",
-      "from": {"data": "layout"},
-      "properties": {
-        "update": {
-          "width": {"field": "width"},
-          "height": {"field": "height"}
-        }
-      },
-      "marks": [
-        {
-          "name": "marks",
-          "type": "rect",
-          "from": {"data": "source"},
-          "properties": {
-            "update": {
-              "xc": {"scale": "x","field": "Medicine Class"},
-              "width": {"value": 20},
-              "y": {
-                "scale": "y",
-                "field": "Number of Medications"
-              },
-              "y2": {"scale": "y","value": 0},
-              "fill": {"value": "#4682b4"}
-            }
-          }
-        }
-      ],
-      "scales": [
-        {
-          "name": "x",
-          "type": "ordinal",
-          "domain": {
-            "data": "source",
-            "field": "Medicine Class",
-            "sort": true
-          },
-          "bandSize": 21,
-          "round": true,
-          "points": true,
-          "padding": 1
-        },
-        {
-          "name": "y",
-          "type": "linear",
-          "domain": {
-            "data": "source",
-            "field": "Number of Medications"
-          },
-          "rangeMin": 200,
-          "rangeMax": 0,
-          "round": true,
-          "nice": true,
-          "zero": true
-        }
-      ],
-      "axes": [
-        {
-          "type": "x",
-          "scale": "x",
-          "grid": false,
-          "ticks": 5,
-          "title": "Medicine Class",
-          "properties": {
-            "labels": {
-              "text": {
-                "template": "{{ datum[\"data\"] | truncate:25 }}"
-              },
-              "angle": {"value": 270},
-              "align": {"value": "right"},
-              "baseline": {"value": "middle"}
-            }
-          }
-        },
-        {
-          "type": "y",
-          "scale": "y",
-          "format": "s",
-          "grid": true,
-          "layer": "back",
-          "title": "Number of Medications"
-        }
-      ]
-    }
-  ]
+  </style>
+</head>
+<body>
+  <h1>Template for Embedding Vega-Lite Visualization</h1>
+  <div>See code at <a href="https://github.com/vega/vega-lite-demo">https://github.com/vega/vega-lite-demo</a></div>
+  <!-- Container for the visualization -->
+  <div id="vis"></div>
+
+  <script>
+   Assign the specification to a local variable vlSpec.
+  var vlSpec = {
+   {
+  "description": "A simple bar chart with embedded data.",
+  "data": {
+    "values": [
+      {"Medicine Class": "Immunilogical Agent","Number of Medications": 48}, {"Medicine Class": "Antineoplastic Agent","Number of Medications": 92},
+      {"Medicine Class": "Antipsychotic","Number of Medications": 17}, {"Medicine Class": "Antiviral","Number of Medications": 25},
+      {"Medicine Class": "Diagnostic","Number of Medications": 25}, {"Medicine Class": "Central Nervous System","Number of Medications": 38},{"Medicine Class": "Vaccine","Number of Medications": 36},
+      {"Medicine Class": "Antidiabetic","Number of Medications": 33}, {"Medicine Class": "Gastrointestinal Agent","Number of Medications": 30}, {"Medicine Class": "Anticonvulsent","Number of Medications": 20}
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {"field": "Medicine Class", "type": "ordinal"},
+    "y": {"field": "Number of Medications", "type": "quantitative"}
+  }
 }
+        "axis": {
+          "title": "Average of b"
+        }
+      }
+    }
+  };
+
+  var embedSpec = {
+    mode: "vega-lite",  // Instruct Vega-Embed to use the Vega-Lite compiler
+    spec: vlSpec
+    // You can add more vega-embed configuration properties here.
+    // See https://github.com/vega/vega/wiki/Embed-Vega-Web-Components#configuration-propeties for more information.
+  };
+
+  // Embed the visualization in the container with id `vis`
+  vg.embed("#vis", embedSpec, function(error, result) {
+    // Callback receiving the View instance and parsed Vega spec
+    // result.view is the View, which resides under the '#vis' element
+  });
+  </script>
+</body>
+</html>
 
 ProPublica has tracked drug companies' payments to doctors since 2009 through a searchable database called <a href="http://projects.propublica.org/docdollars/"><span class="s1">Dollars for Docs</span></a>. But this covers only 17 companies, most of which have been compelled to release this information under legal settlements with the government. It has no information from medical device makers.</p>
 <p class="p5">The list of most promoted drugs featured many recent arrivals: 14 of the top 20 were approved by the Food and Drug Administration since 2010. Some treat similar conditions, including diabetes, schizophrenia and chronic obstructive pulmonary disease, so the competition among them is fierce. "They're fighting over the same doctors, I guarantee you," said Rhonda Greenapple Simoff, founder of a consulting firm that advises pharmaceutical companies in Bernardsville, N.J.</p>
