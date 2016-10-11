@@ -38,71 +38,7 @@ ProPublica, Jan. 7, 2015, 2 p.m.</i></p>
 <p class="p5">"We just received a huge amount of interest and questions and need for education," Hobbs said, referring to inquiries by health care professionals, particularly primary care doctors. "You see the fruits of that in this report."</p>
 <p class="p5">Eliquis, the anticoagulant jointly marketed by Bristol-Myers Squibb and Pfizer, ranked second in its link to spending on physicians, with nearly $8 million, our analysis showed. In a statement, the companies said their spending helps ensure physicians understand the appropriate use of Eliquis. Because the drug is prescribed by physicians in different specialties, the statement said, "it is critical to have a speaker program that adequately provides robust education to these physicians."</p>
 <p class="p5">The drug associated with the third-most payments to doctors was <a href="http://projects.propublica.org/open-payments/?search=drug&amp;main=5690&amp;compare="><span class="s2">Brilinta</span></a>, a different type of blood thinner made by AstraZeneca that vies for sales with Plavix, which is now available generically. In an email, AstraZeneca said it had identified Brilinta as one of its "key platforms for growth" and increased speaker and research spending on it. "Physicians are also indispensable partners in our efforts to bring new medicines to patients," the company said.</p>
-<p class="p5"> 
-<head>
-  <title>Vega Lite Bar Chart</title>
-  <meta charset="utf-8">
-
-  <script src="//d3js.org/d3.v3.min.js"></script>
-  <script src="//vega.github.io/vega/vega.js"></script>
-  <script src="//vega.github.io/vega-lite/vega-lite.js"></script>
-  <script src="//vega.github.io/vega-editor/vendor/vega-embed.js" charset="utf-8"></script>
-
-  <style media="screen">
-    /* Add space between vega-embed links  */
-    .vega-actions a {
-      margin-right: 5px;
-    }
-  </style>
-</head>
-<body>
-  <h1>Template for Embedding Vega-Lite Visualization</h1>
-  <div>See code at <a href="https://github.com/vega/vega-lite-demo">https://github.com/vega/vega-lite-demo</a></div>
-  <!-- Container for the visualization -->
-  <div id="vis"></div>
-
-  <script>
-   Assign the specification to a local variable vlSpec.
-  var vlSpec = {
-   {
-  "description": "A simple bar chart with embedded data.",
-  "data": {
-    "values": [
-      {"Medicine Class": "Immunilogical Agent","Number of Medications": 48}, {"Medicine Class": "Antineoplastic Agent","Number of Medications": 92},
-      {"Medicine Class": "Antipsychotic","Number of Medications": 17}, {"Medicine Class": "Antiviral","Number of Medications": 25},
-      {"Medicine Class": "Diagnostic","Number of Medications": 25}, {"Medicine Class": "Central Nervous System","Number of Medications": 38},{"Medicine Class": "Vaccine","Number of Medications": 36},
-      {"Medicine Class": "Antidiabetic","Number of Medications": 33}, {"Medicine Class": "Gastrointestinal Agent","Number of Medications": 30}, {"Medicine Class": "Anticonvulsent","Number of Medications": 20}
-    ]
-  },
-  "mark": "bar",
-  "encoding": {
-    "x": {"field": "Medicine Class", "type": "ordinal"},
-    "y": {"field": "Number of Medications", "type": "quantitative"}
-  }
-}
-        "axis": {
-          "title": "Average of b"
-        }
-      }
-    }
-  };
-
-  var embedSpec = {
-    mode: "vega-lite",  // Instruct Vega-Embed to use the Vega-Lite compiler
-    spec: vlSpec
-    // You can add more vega-embed configuration properties here.
-    // See https://github.com/vega/vega/wiki/Embed-Vega-Web-Components#configuration-propeties for more information.
-  };
-
-  // Embed the visualization in the container with id `vis`
-  vg.embed("#vis", embedSpec, function(error, result) {
-    // Callback receiving the View instance and parsed Vega spec
-    // result.view is the View, which resides under the '#vis' element
-  });
-  </script>
-</body>
-</html>
-
+<p class="p5">![Image](file:///Users/lauramayhew/Downloads/vega%20(2).png)
 ProPublica has tracked drug companies' payments to doctors since 2009 through a searchable database called <a href="http://projects.propublica.org/docdollars/"><span class="s1">Dollars for Docs</span></a>. But this covers only 17 companies, most of which have been compelled to release this information under legal settlements with the government. It has no information from medical device makers.</p>
 <p class="p5">The list of most promoted drugs featured many recent arrivals: 14 of the top 20 were approved by the Food and Drug Administration since 2010. Some treat similar conditions, including diabetes, schizophrenia and chronic obstructive pulmonary disease, so the competition among them is fierce. "They're fighting over the same doctors, I guarantee you," said Rhonda Greenapple Simoff, founder of a consulting firm that advises pharmaceutical companies in Bernardsville, N.J.</p>
 <p class="p5">Largely absent from the top of the list were drugs that cure disease, such as a new class of hepatitis C treatments, or those that significantly extend life, particularly for cancer patients. If a drug is either the first to treat a disease or is much better than existing drugs, said Dr. Sidney Wolfe, the founder and now senior adviser to Public Citizen's Health Research Group, "they 'sell themselves' on the merits of their unique benefits."</p>
