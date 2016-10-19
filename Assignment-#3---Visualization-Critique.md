@@ -16,7 +16,7 @@ You should choose one of the following pieces to serve as the object of your cri
 - C
 
 **Writing the Critique**  
-_"Critique is a form of analysis that uses critical thinking to determine whether a design is expected to achieve its desired objectives (and adhere to any pertinent best practices or heuristics)"_ - Conor and Irizarry in [_Discussing Design_](https://www.amazon.com/Discussing-Design-Improving-Communication-Collaboration/dp/B00ZVG1PPC/)
+> "Critique is a form of analysis that uses critical thinking to determine whether a design is expected to achieve its desired objectives (and adhere to any pertinent best practices or heuristics)" - Conor and Irizarry in [_Discussing Design_](https://www.amazon.com/Discussing-Design-Improving-Communication-Collaboration/dp/B00ZVG1PPC/)
 
 How is the visualization a success or a failure? In your critique be sure to assess the range of design choices you observe such as the use of color, visual representations and encodings, accuracy of data or visual representations, data quality, use of space (e.g. gestalt laws) or ordering and architecture of information, the effectiveness of use of labels, annotations and other context, interactivity and navigation, usability, clarity, and ethical considerations. You can consult the [general](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/raw/master/Heuristics/Nielson%E2%80%99s%2010%20Usability%20Heuristics.pdf) and [visualization-specific](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/raw/master/Heuristics/Vis%20Heuristics.pdf) lists of design heuristics for additional ideas of things to critique. 
 
