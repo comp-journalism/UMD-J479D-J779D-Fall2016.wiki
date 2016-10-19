@@ -11,9 +11,10 @@ The goal of this assignment is to develop and practice a critical eye towards da
 You can get warmed up by reading an [example](http://worrydream.com/#!/HowManyHouseholds), or [two](http://thewhyaxis.info/jobs/), or [three](https://eagereyes.org/blog/2012/bikini-chart) of a visualization critique. You can learn more about the context of visualization criticism in [this blog post](https://eagereyes.org/criticism/criticism-visualization-criticism-criticism) by Robert Kosara and in [this post](https://medium.com/@hint_fm/design-and-redesign-4ab77206cf9) by Viégas and Wattenberg. 
 
 You should choose one of the following pieces to serve as the object of your critique.
-- Ritchie King and Nate Silver. Which Flight Will Get You There Fastest? [Interactive](http://projects.fivethirtyeight.com/flights/)
-- B
-- C
+- Ritchie King and Nate Silver. Which Flight Will Get You There Fastest? FiveThirtyEight. [Link](http://projects.fivethirtyeight.com/flights/)
+- The Best and Worst Places to Grow Up: How Your Area Compares. New York Times. [Link](http://www.nytimes.com/interactive/2015/05/03/upshot/the-best-and-worst-places-to-grow-up-how-your-area-compares.html)
+-  Lena Groeger, Charles Ornstein, and Ryann Grochowski Jones. Treatment Tracker. ProPublica. [Link](https://projects.propublica.org/treatment/)
+- Gasoline Prices Around the World: The Real Cost of Filling Up. Bloomberg. [Link](http://www.bloomberg.com/graphics/gas-prices/)
 
 **Writing the Critique**  
 > "Critique is a form of analysis that uses critical thinking to determine whether a design is expected to achieve its desired objectives (and adhere to any pertinent best practices or heuristics)" - Conor and Irizarry in [_Discussing Design_](https://www.amazon.com/Discussing-Design-Improving-Communication-Collaboration/dp/B00ZVG1PPC/)
