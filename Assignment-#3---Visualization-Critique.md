@@ -11,7 +11,7 @@ The goal of this assignment is to develop and practice a critical eye towards da
 You can get warmed up by reading an [example](http://worrydream.com/#!/HowManyHouseholds), or [two](http://thewhyaxis.info/jobs/), or [three](https://eagereyes.org/blog/2012/bikini-chart) of a visualization critique. You can learn more about the context of visualization criticism in [this blog post](https://eagereyes.org/criticism/criticism-visualization-criticism-criticism) by Robert Kosara and in [this post](https://medium.com/@hint_fm/design-and-redesign-4ab77206cf9) by Viégas and Wattenberg. 
 
 You should choose one of the following pieces to serve as the object of your critique.
-- A
+- Ritchie King and Nate Silver. Which Flight Will Get You There Fastest? [Interactive](http://projects.fivethirtyeight.com/flights/)
 - B
 - C
 
