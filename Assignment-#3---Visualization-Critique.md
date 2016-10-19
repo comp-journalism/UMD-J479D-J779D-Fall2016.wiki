@@ -4,10 +4,10 @@
 **Out:** October 24, 2016  
 **Due:** November 7, 2017
 
-**Overview.**
+**Overview.**  
 The goal of this assignment is to develop and practice a critical eye towards data visualization. You will select a data visualization from a list of provided options and write a ~1000 word critique including appropriate illustrations or screenshots to make your points. 
 
-**Getting Started.**
+**Getting Started.**  
 You can get warmed up by reading an [example](http://worrydream.com/#!/HowManyHouseholds), or [two](http://thewhyaxis.info/jobs/), or [three](https://eagereyes.org/blog/2012/bikini-chart) of a visualization critique. You can learn more about the context of visualization criticism in [this blog post](https://eagereyes.org/criticism/criticism-visualization-criticism-criticism) by Robert Kosara and in [this post](https://medium.com/@hint_fm/design-and-redesign-4ab77206cf9) by Viégas and Wattenberg. 
 
 You should choose one of the following pieces to serve as the object of your critique.
@@ -15,8 +15,8 @@ You should choose one of the following pieces to serve as the object of your cri
 - B
 - C
 
-*Writing the Critique*
-_"Critique is a form of analysis that uses critical thinking to determine whether a design is expected to achieve its desired objectives (and adhere to any pertinent best practices or heuristics)"_
+**Writing the Critique**  
+_"Critique is a form of analysis that uses critical thinking to determine whether a design is expected to achieve its desired objectives (and adhere to any pertinent best practices or heuristics)"_ - Conor and Irizarry in [_Discussing Design_](https://www.amazon.com/Discussing-Design-Improving-Communication-Collaboration/dp/B00ZVG1PPC/)
 
 How is the visualization a success or a failure? In your critique be sure to assess the range of design choices you observe such as the use of color, visual representations and encodings, accuracy of data or visual representations, data quality, use of space (e.g. gestalt laws) or ordering and architecture of information, the effectiveness of use of labels, annotations and other context, interactivity and navigation, usability, clarity, and ethical considerations. You can consult the [general](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/raw/master/Heuristics/Nielson%E2%80%99s%2010%20Usability%20Heuristics.pdf) and [visualization-specific](https://github.com/comp-journalism/UMD-J479D-J779D-Fall2015/raw/master/Heuristics/Vis%20Heuristics.pdf) lists of design heuristics for additional ideas of things to critique. 
 
