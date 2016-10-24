@@ -1,6 +1,6 @@
 Add links to your in-class critiques below. 
 
-Group 1:
+Group 1:https://docs.google.com/presentation/d/1GcyJv8eba0pdFOW48caD5EBBia4A5BIpLInhFwBt3Ww/edit#slide=id.p
 
 Group 2: https://docs.google.com/a/umd.edu/document/d/10U-_B8t_aLBVxonN6mSSbeEbY8cGzlf80YJBpTyurKs/edit?usp=sharing
 
