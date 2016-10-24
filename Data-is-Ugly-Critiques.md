@@ -4,7 +4,7 @@ Group 1:
 
 Group 2: https://docs.google.com/a/umd.edu/document/d/10U-_B8t_aLBVxonN6mSSbeEbY8cGzlf80YJBpTyurKs/edit?usp=sharing
 
-Group 3:
+Group 3: [presentation link] (https://docs.google.com/presentation/d/1zTDy4-nErBiPdJg-Nw1gib_IsVt5HZdQ7c1RcYoGkRQ/edit#slide=id.g138d49c5d9_0_210)
 
 Group 4:
 
