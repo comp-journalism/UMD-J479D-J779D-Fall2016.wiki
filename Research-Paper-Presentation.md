@@ -45,7 +45,7 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
 - November 14
   - **Isha Kaur Ratti**: Data-Driven Guides: Supporting Expressive Design for Information Graphics
 - November 21
-  - **Akshata S Salehittal**: Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. 
+  - 
 - November 28 (slot 1)
   - **Nick Thieme**: Yea-Seul Kim, Jessica Hullman, Maneesh Agrawala. Generating Personalized Spatial Analogies for Distances and Areas. Proc. Conference on Human Factors in Computing Systems (CHI). 2016.
 - November 28 (slot 2)
@@ -54,6 +54,7 @@ Graphics, 2014, 20 (12) [PDF](https://hal.inria.fr/hal-01027582/document)
   - **Utkarsha Devkar**: Yvonne Jansen, Pierre Dragicevic, Petra Isenberg, Jason Alexander, Abhijit Karnik, et al. Opportunities and Challenges for Data Physicalization. Proceedings of the ACM Conference on Human Factors in Computing Systems (CHI), Apr 2015.
 - November 28 (slot 4)
   - **Kushal Thakkar**: Johanna Fulda, Matthew Brehmer, and Tamara Munzner. TimeLineCurator: Interactive Authoring of Visual Timelines from Unstructured Text. IEEE Transactions on Visualization and Computer Graphics (TVCG). Proceedings of IEEE Conference on Visual Analytics Science and Technology (VAST), 2015. [PDF](http://www.cs.ubc.ca/labs/imager/tr/2015/TimeLineCurator/tlc_2015.pdf)
+  - November 28 (slot 5) **Akshata S Salehittal**: Fereshteh Amini et al. Understanding Data Videos: Looking at Narrative Visualization through the Cinematography Lens. Proc. Human Factors in Computing Systems (CHI). 2015. 
 - December 5 (slot 1)
   - **Gaurav Shahane**: Benjamin Bach, Natalie Kerracher, Kyle Wm. Hall, Sheelagh Carpendale, Jessie Kennedy, and Nathalie Henry Riche. 2016. Telling Stories about Dynamic Networks with Graph Comics. Proc. Human Factors in Computing Systems (CHI). 2016.
 - December 5 (slot 2)
