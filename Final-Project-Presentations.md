@@ -9,5 +9,5 @@ Presentations will go in order as specified here:
 - Alex Quiñones & Karishma Ghiya, [Expiration of Free Disabled Parking](https://umd.box.com/s/e9vmfztphhfaeowydwmnavntvbp4vi98)
 - Isha Ratti & Dean Crasto 
 - Guarav Shahane & Akshata Salehittal
-- Utkarsha Devkar & Jacob Bacher
+- Utkarsha Devkar & Jacob Bacher, [Diving into Chicago's Restaurant Data] (https://docs.google.com/presentation/d/1P0GFmEly-Sj2F-ROh6aR9uFI0MjPt_xJdpIuc3tLJrM/edit?usp=sharing)
 
