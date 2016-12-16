@@ -4,7 +4,7 @@ Presentations will go in order as specified here:
 
 - Nick Thieme & Ben Harris  [Technological Gentrification in Washington, D.C.](https://docs.google.com/presentation/d/1T8ED05RQyHlIrduACSDqg_RF9hmWL0Y_n2er67OHPuw/edit?usp=sharing) 
 - Snigdha Petluru & Hannah Burke, [SAT Performance of D.C. Public Schools on the Decline] (https://docs.google.com/presentation/d/1VZrkrjWoVFkuI5uQnotgpOGYFbzyuponXhMRlh6nHYc/edit?usp=sharing)
-- Viral Shah & Meghan Moriarity [Parking Issues at UMD] (https://terpconnect.umd.edu/~mmoriar1/)
+- Viral Shah & Meghan Moriarity [Parking Issues at UMD] (https://terpconnect.umd.edu/~vshah12/UMD_ParkingIssues/)
 - Sanjna Srivatsa & Kushal Thakkar
 - Alex Quiñones & Karishma Ghiya, [Expiration of Free Disabled Parking](https://umd.box.com/s/e9vmfztphhfaeowydwmnavntvbp4vi98)
 - Isha Ratti & Dean Crasto [How Safe is the Big Apple?]
